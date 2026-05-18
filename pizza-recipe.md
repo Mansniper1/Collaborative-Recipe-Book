@@ -26,4 +26,4 @@ Portion the dough into the size of the pizzas you will be making. I divided mine
 Spread 1 (14-ounce) jar pizza sauce evenly about an inch from the edge. Top with 2 cups mozzarella cheese and desired toppings.
 Bake at 400 degrees Fahrenheit for 15-20 minutes.
 ## Image Link
-https://therecipecritic.com/homemade-pizza/
+https://therecipecritic.com/wp-content/uploads/2019/05/besthomemadepizza3.jpg
